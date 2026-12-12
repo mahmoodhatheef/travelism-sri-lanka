@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "note": "Curated general travel guidance for Travelism. Always follow signs and instructions at each site.",
+  "phrases": [
+    {
+      "english": "Hello / Welcome",
+      "sinhala": "ආයුබෝවන්",
+      "sinhalaRoman": "Āyubōwan",
+      "tamil": "வணக்கம்",
+      "tamilRoman": "Vanakkam"
+    },
+    {
+      "english": "Thank you",
+      "sinhala": "ස්තූතියි",
+      "sinhalaRoman": "Stūtiyi",
+      "tamil": "நன்றி",
+      "tamilRoman": "Nandri"
+    },
+    {
+      "english": "How are you?",
+      "sinhala": "කොහොමද?",
+      "sinhalaRoman": "Kohomada?",
+      "tamil": "எப்படி இருக்கிறீர்கள்?",
+      "tamilRoman": "Eppadi irukkireergal?"
+    },
+    {
+      "english": "Yes",
+      "sinhala": "ඔව්",
+      "sinhalaRoman": "Ow",
+      "tamil": "ஆம்",
+      "tamilRoman": "Aam"
+    },
+    {
+      "english": "No",
+      "sinhala": "නැහැ",
+      "sinhalaRoman": "Næhæ",
+      "tamil": "இல்லை",
+      "tamilRoman": "Illai"
+    },
+    {
+      "english": "Excuse me / Sorry",
+      "sinhala": "සමාවෙන්න",
+      "sinhalaRoman": "Samāwenna",
+      "tamil": "மன்னிக்கவும்",
+      "tamilRoman": "Mannikkavum"
+    },
+    {
+      "english": "How much is this?",
+      "sinhala": "මේක කීයද?",
+      "sinhalaRoman": "Mēka kīyada?",
+      "tamil": "இது எவ்வளவு?",
+      "tamilRoman": "Idhu evvalavu?"
+    },
+    {
+      "english": "Where is the toilet?",
+      "sinhala": "වැසිකිළිය කොහෙද?",
+      "sinhalaRoman": "Wæsikiliya koheda?",
+      "tamil": "கழிப்பறை எங்கே?",
+      "tamilRoman": "Kazhipparai enge?"
+    },
+    {
+      "english": "Water",
+      "sinhala": "වතුර",
+      "sinhalaRoman": "Wathura",
+      "tamil": "தண்ணீர்",
+      "tamilRoman": "Thanneer"
+    },
+    {
+      "english": "Delicious",
+      "sinhala": "රසයි",
+      "sinhalaRoman": "Rasai",
+      "tamil": "சுவையாக இருக்கிறது",
+      "tamilRoman": "Suvaiyaaga irukkiradhu"
+    },
+    {
+      "english": "I don't understand",
+      "sinhala": "මට තේරෙන්නේ නැහැ",
+      "sinhalaRoman": "Mata thērennē næhæ",
+      "tamil": "எனக்குப் புரியவில்லை",
+      "tamilRoman": "Enakku puriyavillai"
+    },
+    {
+      "english": "Help!",
+      "sinhala": "උදව් කරන්න!",
+      "sinhalaRoman": "Udaw karanna!",
+      "tamil": "உதவி!",
+      "tamilRoman": "Udhavi!"
+    },
+    {
+      "english": "Goodbye",
+      "sinhala": "ගිහින් එන්නම්",
+      "sinhalaRoman": "Gihin ennam",
+      "tamil": "போய் வருகிறேன்",
+      "tamilRoman": "Poi varugiren"
+    }
+  ],
+  "customs": [
+    {
+      "title": "Dress modestly at religious sites",
+      "text": "Cover shoulders and knees at temples, kovils, churches and mosques. A light scarf or sarong is useful to carry.",
+      "icon": "checkroom"
+    },
+    {
+      "title": "Remove shoes and hats",
+      "text": "Take off shoes and hats before entering temple grounds and shrine rooms. Socks are usually fine on hot stone.",
+      "icon": "do_not_step"
+    },
+    {
+      "title": "Respect Buddha images",
+      "text": "Do not pose for photos with your back to a Buddha statue, touch statues or climb on them. Visible Buddha tattoos can cause problems at sites and on entry.",
+      "icon": "temple_buddhist"
+    },
+    {
+      "title": "Use your right hand",
+      "text": "Give and receive money, gifts and food with your right hand, or with both hands as a sign of respect.",
+      "icon": "pan_tool"
+    },
+    {
+      "title": "Poya (full-moon) days",
+      "text": "Each full-moon day is a public holiday. Alcohol and meat sales are usually restricted, and temples are busy with worshippers.",
+      "icon": "dark_mode"
+    },
+    {
+      "title": "Ask before photographing people",
+      "text": "Ask permission before photographing people, especially monks, worshippers and children.",
+      "icon": "photo_camera"
+    },
+    {
+      "title": "Public behaviour",
+      "text": "Public displays of affection are frowned upon. Keep voices low in religious places.",
+      "icon": "groups"
+    }
+  ],
+  "food": [
+    {
+      "title": "Rice and curry",
+      "text": "The everyday meal: rice with several vegetable, lentil and meat or fish curries, often served at lunch.",
+      "icon": "rice_bowl"
+    },
+    {
+      "title": "Hoppers (appa)",
+      "text": "Bowl-shaped crispy pancakes made from rice flour and coconut milk; try an egg hopper with lunu miris.",
+      "icon": "egg"
+    },
+    {
+      "title": "Kottu roti",
+      "text": "Chopped flatbread stir-fried with vegetables, egg or meat on a hot griddle, popular in the evening.",
+      "icon": "restaurant"
+    },
+    {
+      "title": "String hoppers (idiyappam)",
+      "text": "Steamed nests of rice noodles eaten with curry or coconut sambol, common for breakfast.",
+      "icon": "ramen_dining"
+    },
+    {
+      "title": "Pol sambol",
+      "text": "Fresh coconut relish with chilli, onion and lime that goes with almost everything.",
+      "icon": "soup_kitchen"
+    },
+    {
+      "title": "King coconut (thambili)",
+      "text": "Orange coconut sold at roadside stalls; a refreshing, natural way to stay hydrated.",
+      "icon": "local_drink"
+    },
+    {
+      "title": "Curd and treacle",
+      "text": "Buffalo-milk curd served with kithul palm treacle, a southern speciality.",
+      "icon": "icecream"
+    },
+    {
+      "title": "Jaffna crab curry",
+      "text": "A rich, spicy northern curry; spice levels can be high, so ask for mild if needed.",
+      "icon": "set_meal"
+    }
+  ],
+  "worship": [
+    {
+      "title": "Temple of the Sacred Tooth Relic, Kandy",
+      "text": "Sri Lanka's most important Buddhist shrine. Wear white or light modest clothing; ceremonies take place several times a day.",
+      "icon": "temple_buddhist"
+    },
+    {
+      "title": "Sri Maha Bodhi, Anuradhapura",
+      "text": "A sacred fig tree grown from a cutting of the Bodhi tree in India; one of the oldest recorded trees in the world.",
+      "icon": "park"
+    },
+    {
+      "title": "Nallur Kandaswamy Kovil, Jaffna",
+      "text": "A major Hindu temple. Men usually remove their shirts before entering; the annual festival draws large crowds.",
+      "icon": "temple_hindu"
+    },
+    {
+      "title": "Sri Pada (Adam's Peak)",
+      "text": "A mountain sacred to Buddhists, Hindus, Muslims and Christians. The pilgrimage season is roughly December to May.",
+      "icon": "landscape"
+    },
+    {
+      "title": "St. Anthony's Church, Kochchikade",
+      "text": "A well-known Catholic church in Colombo visited by people of many faiths.",
+      "icon": "church"
+    },
+    {
+      "title": "Jami Ul-Alfar Mosque, Pettah",
+      "text": "The striking red-and-white mosque in Colombo; dress modestly and avoid prayer times.",
+      "icon": "mosque"
+    }
+  ],
+  "responsible": [
+    {
+      "title": "Keep your distance from wildlife",
+      "text": "Do not feed or call animals. Choose licensed safari jeeps that do not crowd leopards or elephants.",
+      "icon": "pets"
+    },
+    {
+      "title": "No plastic in protected areas",
+      "text": "Polythene is not allowed in national parks and many reserves; carry a reusable bottle and bag.",
+      "icon": "eco"
+    },
+    {
+      "title": "Choose ethical whale and turtle tours",
+      "text": "Avoid operators that chase whales or keep turtles in small tanks for photos.",
+      "icon": "water"
+    },
+    {
+      "title": "Do not buy coral, shells or ivory",
+      "text": "Taking or buying protected natural items harms reefs and wildlife and may be illegal to export.",
+      "icon": "block"
+    },
+    {
+      "title": "Support local businesses",
+      "text": "Stay in family guesthouses, eat at local restaurants and buy crafts directly from makers.",
+      "icon": "storefront"
+    },
+    {
+      "title": "Stay on marked trails",
+      "text": "Protect fragile habitats and your own safety by keeping to paths, especially near cliffs and waterfalls.",
+      "icon": "hiking"
+    }
+  ],
+  "advice": [
+    {
+      "title": "Monsoon seasons",
+      "text": "The south-west monsoon (about May to September) brings rain to the west and south; the north-east monsoon (about October to January) affects the north and east. Plan beaches accordingly.",
+      "icon": "cloud"
+    },
+    {
+      "title": "Getting around",
+      "text": "Agree on tuk-tuk fares before starting or use metered or app-based rides. Reserve popular train seats early.",
+      "icon": "directions"
+    },
+    {
+      "title": "Health and water",
+      "text": "Drink bottled or boiled water, use sun protection and insect repellent, and carry basic medicines.",
+      "icon": "health_and_safety"
+    },
+    {
+      "title": "Money",
+      "text": "Carry some cash in small notes for rural areas, entrance tickets and markets; cards are accepted in larger hotels and shops.",
+      "icon": "payments"
+    },
+    {
+      "title": "Save trips for offline use",
+      "text": "Mobile signal can be weak in the hills and national parks. Travelism keeps your saved trips and favourites on the phone.",
+      "icon": "offline_pin"
+    }
+  ],
+  "emergency": [
+    {
+      "name": "Police emergency",
+      "number": "119"
+    },
+    {
+      "name": "Ambulance (Suwa Seriya)",
+      "number": "1990"
+    },
+    {
+      "name": "Fire and rescue",
+      "number": "110"
+    },
+    {
+      "name": "Tourist information hotline",
+      "number": "1912"
+    }
+  ],
+  "rainyTips": [
+    "Check road conditions before driving in the hills; landslides can close roads after heavy rain.",
+    "Waterfalls and rivers rise quickly. Do not swim or cross streams during or after heavy rain.",
+    "Keep phones and documents in a waterproof bag and pack a light rain jacket.",
+    "Leeches are common on wet forest trails; wear leech socks or long trousers.",
+    "Many museums, temples, tea factories and cooking classes are good indoor options.",
+    "Rain often comes in afternoon bursts; plan outdoor visits for the morning."
+  ]
+}

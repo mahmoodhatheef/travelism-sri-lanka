@@ -1,0 +1,916 @@
+{
+  "version": 1,
+  "note": "Curated Travelism guide data. Costs are approximate 2026 planning estimates in LKR per traveller per day, not live prices.",
+  "destinations": [
+    {
+      "id": "sigiriya",
+      "name": "Sigiriya",
+      "district": "Matale",
+      "province": "Central",
+      "category": "cultural",
+      "isHiddenGem": false,
+      "isFeatured": true,
+      "shortDescription": "Ancient rock fortress rising above the jungle.",
+      "description": "Sigiriya is a 5th-century royal citadel built on top of a 200-metre rock, protected as a UNESCO World Heritage Site. The climb passes landscaped water gardens, the famous frescoes and the giant lion paws before reaching the palace ruins at the summit.",
+      "bestTimeToVisit": "January to April and June to September",
+      "idealDays": 2,
+      "latitude": 7.957,
+      "longitude": 80.7603,
+      "image": "assets/images/destinations/sigiriya.jpg",
+      "imageCredit": "",
+      "dailyCosts": {
+        "budget": {
+          "stay": 5000,
+          "food": 3000,
+          "transport": 2000,
+          "activities": 3000
+        },
+        "mid": {
+          "stay": 15000,
+          "food": 6000,
+          "transport": 5000,
+          "activities": 6000
+        },
+        "luxury": {
+          "stay": 45000,
+          "food": 15000,
+          "transport": 15000,
+          "activities": 10000
+        }
+      },
+      "tips": [
+        "Start the climb by 7.00 am to avoid the midday heat and crowds.",
+        "Carry water and wear shoes with good grip for the steep iron stairways.",
+        "Foreign visitors pay higher entry fees than Sri Lankan residents; confirm the current fee at the ticket counter."
+      ],
+      "nearby": [
+        "Pidurangala Rock",
+        "Dambulla Cave Temple",
+        "Minneriya National Park",
+        "Habarana"
+      ],
+      "rainyDayAlternatives": [
+        {
+          "title": "Sigiriya Museum",
+          "description": "Indoor exhibits on the history and archaeology of the rock fortress, next to the ticket office.",
+          "type": "museum"
+        },
+        {
+          "title": "Dambulla Cave Temple",
+          "description": "Sheltered cave shrines filled with ancient murals and Buddha statues, about 30 minutes away.",
+          "type": "cultural"
+        },
+        {
+          "title": "Village cooking class",
+          "description": "Learn to cook rice and curry with a local family in a covered village kitchen.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "id": "kandy",
+      "name": "Kandy",
+      "district": "Kandy",
+      "province": "Central",
+      "category": "cultural",
+      "isHiddenGem": false,
+      "isFeatured": true,
+      "shortDescription": "Hill capital and home of the Temple of the Tooth.",
+      "description": "Kandy was the last royal capital of Sri Lanka and is home to the Temple of the Sacred Tooth Relic. The city sits beside a scenic lake surrounded by hills and is the gateway to the tea country.",
+      "bestTimeToVisit": "January to April; July or August for the Esala Perahera",
+      "idealDays": 2,
+      "latitude": 7.2906,
+      "longitude": 80.6337,
+      "image": "assets/images/destinations/kandy.jpg",
+      "imageCredit": "",
+      "dailyCosts": {
+        "budget": {
+          "stay": 5000,
+          "food": 3000,
+          "transport": 1500,
+          "activities": 2500
+        },
+        "mid": {
+          "stay": 14000,
+          "food": 6000,
+          "transport": 4500,
+          "activities": 5000
+        },
+        "luxury": {
+          "stay": 40000,
+          "food": 14000,
+          "transport": 14000,
+          "activities": 9000
+        }
+      },
+      "tips": [
+        "Cover shoulders and knees when visiting temples, and remove shoes and hats.",
+        "Book seats early if you plan to watch the Esala Perahera procession.",
+        "Evening traffic around the lake can be heavy; walk short distances."
+      ],
+      "nearby": [
+        "Temple of the Sacred Tooth Relic",
+        "Royal Botanical Gardens, Peradeniya",
+        "Kandy Lake",
+        "Bahirawakanda Vihara"
+      ],
+      "rainyDayAlternatives": [
+        {
+          "title": "Kandyan cultural dance show",
+          "description": "Traditional drumming and dance performances held in indoor halls near the lake each evening.",
+          "type": "indoor"
+        },
+        {
+          "title": "Ceylon Tea Museum",
+          "description": "A museum in a former tea factory at Hanthana showing old machinery and the history of Ceylon tea.",
+          "type": "museum"
+        },
+        {
+          "title": "Temple of the Tooth museums",
+          "description": "Covered museum halls inside the temple complex.",
+          "type": "museum"
+        }
+      ]
+    },
+    {
+      "id": "ella",
+      "name": "Ella",
+      "district": "Badulla",
+      "province": "Uva",
+      "category": "hill_country",
+      "isHiddenGem": false,
+      "isFeatured": true,
+      "shortDescription": "Misty hill town with tea estates and easy hikes.",
+      "description": "Ella is a relaxed hill-country village surrounded by tea estates, waterfalls and viewpoints. It is famous for the Nine Arches Bridge and for the scenic train journey from Kandy.",
+      "bestTimeToVisit": "January to April",
+      "idealDays": 3,
+      "latitude": 6.8667,
+      "longitude": 81.0466,
+      "image": "assets/images/destinations/ella.jpg",
+      "imageCredit": "",
+      "dailyCosts": {
+        "budget": {
+          "stay": 5500,
+          "food": 3000,
+          "transport": 1500,
+          "activities": 2000
+        },
+        "mid": {
+          "stay": 16000,
+          "food": 6500,
+          "transport": 4500,
+          "activities": 5000
+        },
+        "luxury": {
+          "stay": 45000,
+          "food": 15000,
+          "transport": 12000,
+          "activities": 9000
+        }
+      },
+      "tips": [
+        "Reserved train seats on the Kandy to Ella route sell out early.",
+        "Start Ella Rock or Little Adam's Peak in the morning before clouds roll in.",
+        "Trails become slippery after rain; wear proper shoes."
+      ],
+      "nearby": [
+        "Nine Arches Bridge",
+        "Little Adam's Peak",
+        "Ella Rock",
+        "Ravana Falls"
+      ],
+      "rainyDayAlternatives": [
+        {
+          "title": "Tea factory tour",
+          "description": "Watch tea being withered, rolled and dried at a nearby working tea factory.",
+          "type": "indoor"
+        },
+        {
+          "title": "Cooking class",
+          "description": "Several guesthouses run covered rice-and-curry cooking classes.",
+          "type": "food"
+        },
+        {
+          "title": "Cafe and craft shops",
+          "description": "Ella town has many cafes and small craft shops to visit between showers.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "id": "galle_fort",
+      "name": "Galle Fort",
+      "district": "Galle",
+      "province": "Southern",
+      "category": "cultural",
+      "isHiddenGem": false,
+      "isFeatured": true,
+      "shortDescription": "Colonial-era fort town on the southern coast.",
+      "description": "Galle Fort is a UNESCO-listed fortified old town first built by the Portuguese and expanded by the Dutch. Its ramparts, lighthouse, churches and narrow streets of shops and cafes make it ideal for walking.",
+      "bestTimeToVisit": "December to April",
+      "idealDays": 2,
+      "latitude": 6.026,
+      "longitude": 80.217,
+      "image": "assets/images/destinations/galle_fort.jpg",
+      "imageCredit": "",
+      "dailyCosts": {
+        "budget": {
+          "stay": 6000,
+          "food": 3500,
+          "transport": 1500,
+          "activities": 1500
+        },
+        "mid": {
+          "stay": 18000,
+          "food": 7000,
+          "transport": 4000,
+          "activities": 4000
+        },
+        "luxury": {
+          "stay": 55000,
+          "food": 16000,
+          "transport": 12000,
+          "activities": 8000
+        }
+      },
+      "tips": [
+        "Walk the ramparts around sunset for the best light and cooler air.",
+        "Most of the fort is easy to explore on foot.",
+        "Respect residents' privacy when photographing homes."
+      ],
+      "nearby": [
+        "Galle Lighthouse",
+        "Unawatuna Beach",
+        "Jungle Beach",
+        "Japanese Peace Pagoda"
+      ],
+      "rainyDayAlternatives": [
+        {
+          "title": "National Maritime Museum",
+          "description": "Indoor museum inside the fort walls about the sea and shipping history of the south.",
+          "type": "museum"
+        },
+        {
+          "title": "Dutch Reformed Church",
+          "description": "A historic church with old gravestones set into its floor.",
+          "type": "cultural"
+        },
+        {
+          "title": "Fort cafes and boutiques",
+          "description": "Covered shops and cafes inside restored colonial buildings.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "id": "mirissa",
+      "name": "Mirissa",
+      "district": "Matara",
+      "province": "Southern",
+      "category": "beach",
+      "isHiddenGem": false,
+      "isFeatured": false,
+      "shortDescription": "Palm-lined bay known for whale watching.",
+      "description": "Mirissa is a curved sandy bay on the south coast, popular for swimming, sunsets and seasonal whale-watching boat trips. Coconut Tree Hill gives one of the best-known coastal views in the country.",
+      "bestTimeToVisit": "November to April",
+      "idealDays": 2,
+      "latitude": 5.9483,
+      "longitude": 80.4716,
+      "image": "assets/images/destinations/mirissa.jpg",
+      "imageCredit": "",
+      "dailyCosts": {
+        "budget": {
+          "stay": 6000,
+          "food": 3500,
+          "transport": 1500,
+          "activities": 3000
+        },
+        "mid": {
+          "stay": 17000,
+          "food": 7000,
+          "transport": 4000,
+          "activities": 8000
+        },
+        "luxury": {
+          "stay": 50000,
+          "food": 15000,
+          "transport": 10000,
+          "activities": 15000
+        }
+      },
+      "tips": [
+        "Choose responsible whale-watching operators that keep a safe distance.",
+        "Swim only where the sea is calm; May to October brings rough seas.",
+        "Use reef-safe sunscreen."
+      ],
+      "nearby": [
+        "Coconut Tree Hill",
+        "Secret Beach",
+        "Weligama Bay",
+        "Parrot Rock"
+      ],
+      "rainyDayAlternatives": [
+        {
+          "title": "Ayurveda spa treatment",
+          "description": "Many local spas offer traditional Ayurvedic massages indoors.",
+          "type": "wellness"
+        },
+        {
+          "title": "Sri Lankan cooking class",
+          "description": "Hands-on classes in covered kitchens around Mirissa and Weligama.",
+          "type": "food"
+        },
+        {
+          "title": "Weligama cafes",
+          "description": "A short tuk-tuk ride to sheltered cafes facing the bay.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "id": "nuwara_eliya",
+      "name": "Nuwara Eliya",
+      "district": "Nuwara Eliya",
+      "province": "Central",
+      "category": "hill_country",
+      "isHiddenGem": false,
+      "isFeatured": true,
+      "shortDescription": "Cool highland town surrounded by tea estates.",
+      "description": "Nuwara Eliya sits at around 1,900 metres and is known for its cool climate, colonial-era buildings and tea plantations. It is the base for Horton Plains National Park and World's End.",
+      "bestTimeToVisit": "February to May",
+      "idealDays": 2,
+      "latitude": 6.9497,
+      "longitude": 80.7891,
+      "image": "assets/images/destinations/nuwara_eliya.jpg",
+      "imageCredit": "",
+      "dailyCosts": {
+        "budget": {
+          "stay": 6000,
+          "food": 3000,
+          "transport": 2000,
+          "activities": 2500
+        },
+        "mid": {
+          "stay": 16000,
+          "food": 6500,
+          "transport": 5000,
+          "activities": 6000
+        },
+        "luxury": {
+          "stay": 48000,
+          "food": 15000,
+          "transport": 14000,
+          "activities": 10000
+        }
+      },
+      "tips": [
+        "Pack warm clothing; nights can be cold.",
+        "Visit Horton Plains early, before mist covers World's End around mid-morning.",
+        "April is the busy holiday season; book rooms early."
+      ],
+      "nearby": [
+        "Gregory Lake",
+        "Horton Plains National Park",
+        "Pedro Tea Estate",
+        "Hakgala Botanical Garden"
+      ],
+      "rainyDayAlternatives": [
+        {
+          "title": "Tea factory visit",
+          "description": "Guided tours inside working tea factories such as Pedro Estate.",
+          "type": "indoor"
+        },
+        {
+          "title": "High tea at a heritage hotel",
+          "description": "Colonial-style afternoon tea in one of the town's historic hotels.",
+          "type": "food"
+        },
+        {
+          "title": "Victoria Park",
+          "description": "A short walk between showers in the town-centre park.",
+          "type": "outdoor"
+        }
+      ]
+    },
+    {
+      "id": "yala",
+      "name": "Yala National Park",
+      "district": "Hambantota",
+      "province": "Southern",
+      "category": "wildlife",
+      "isHiddenGem": false,
+      "isFeatured": false,
+      "shortDescription": "Sri Lanka's best-known safari park.",
+      "description": "Yala National Park is famous for leopards, elephants, sloth bears and bird life in a landscape of scrub forest, lagoons and rocky outcrops beside the sea. Safaris run in open jeeps from Tissamaharama and Kirinda.",
+      "bestTimeToVisit": "February to July",
+      "idealDays": 2,
+      "latitude": 6.3725,
+      "longitude": 81.5169,
+      "image": "assets/images/destinations/yala.jpg",
+      "imageCredit": "",
+      "dailyCosts": {
+        "budget": {
+          "stay": 5000,
+          "food": 3000,
+          "transport": 2000,
+          "activities": 9000
+        },
+        "mid": {
+          "stay": 15000,
+          "food": 6000,
+          "transport": 5000,
+          "activities": 15000
+        },
+        "luxury": {
+          "stay": 45000,
+          "food": 15000,
+          "transport": 12000,
+          "activities": 25000
+        }
+      },
+      "tips": [
+        "Book your jeep with a licensed safari operator.",
+        "Early-morning safaris give the best wildlife sightings.",
+        "Stay inside the vehicle at all times. Parts of the park may close around September and October."
+      ],
+      "nearby": [
+        "Tissamaharama Lake",
+        "Kataragama",
+        "Bundala National Park",
+        "Kirinda Temple"
+      ],
+      "rainyDayAlternatives": [
+        {
+          "title": "Kataragama temple complex",
+          "description": "A sacred site for several faiths with covered shrines, about 30 minutes away.",
+          "type": "cultural"
+        },
+        {
+          "title": "Tissamaharama stupa",
+          "description": "A large ancient stupa beside Tissa Lake, a short visit between showers.",
+          "type": "cultural"
+        },
+        {
+          "title": "Sithulpawwa Rock Temple",
+          "description": "An ancient rock temple with sheltered cave shrines near the park.",
+          "type": "cultural"
+        }
+      ]
+    },
+    {
+      "id": "trincomalee",
+      "name": "Trincomalee",
+      "district": "Trincomalee",
+      "province": "Eastern",
+      "category": "beach",
+      "isHiddenGem": false,
+      "isFeatured": false,
+      "shortDescription": "East-coast beaches and a natural harbour.",
+      "description": "Trincomalee has one of the world's largest natural harbours, white-sand beaches at Nilaveli and Uppuveli, and coral reefs at Pigeon Island. The east coast beach season is opposite to the south and west.",
+      "bestTimeToVisit": "May to September",
+      "idealDays": 3,
+      "latitude": 8.5874,
+      "longitude": 81.2152,
+      "image": "assets/images/destinations/trincomalee.jpg",
+      "imageCredit": "",
+      "dailyCosts": {
+        "budget": {
+          "stay": 5000,
+          "food": 3000,
+          "transport": 1500,
+          "activities": 3000
+        },
+        "mid": {
+          "stay": 14000,
+          "food": 6000,
+          "transport": 4500,
+          "activities": 7000
+        },
+        "luxury": {
+          "stay": 42000,
+          "food": 14000,
+          "transport": 12000,
+          "activities": 12000
+        }
+      },
+      "tips": [
+        "Visit between May and September when the east coast sea is calm.",
+        "Snorkel at Pigeon Island only with licensed boats and do not touch coral.",
+        "Dress modestly at Koneswaram Temple."
+      ],
+      "nearby": [
+        "Nilaveli Beach",
+        "Pigeon Island National Park",
+        "Koneswaram Temple",
+        "Marble Beach"
+      ],
+      "rainyDayAlternatives": [
+        {
+          "title": "Koneswaram Temple",
+          "description": "A Hindu temple on Swami Rock with covered halls and sea views.",
+          "type": "cultural"
+        },
+        {
+          "title": "Fort Frederick",
+          "description": "A historic fort you can drive through, with the temple at its end.",
+          "type": "cultural"
+        },
+        {
+          "title": "Kanniya Hot Springs",
+          "description": "Seven small hot-water wells, a short visit when the weather clears.",
+          "type": "outdoor"
+        }
+      ]
+    },
+    {
+      "id": "meemure",
+      "name": "Meemure",
+      "district": "Kandy",
+      "province": "Central",
+      "category": "nature",
+      "isHiddenGem": true,
+      "isFeatured": false,
+      "shortDescription": "Remote village deep in the Knuckles mountain range.",
+      "description": "Meemure is one of Sri Lanka's most remote villages, reached by a narrow mountain road through the Knuckles Range. Visitors come for village homestays, river swims and the hike to Lakegala peak.",
+      "bestTimeToVisit": "January to April",
+      "idealDays": 2,
+      "latitude": 7.4333,
+      "longitude": 80.844,
+      "image": "assets/images/destinations/meemure.jpg",
+      "imageCredit": "",
+      "dailyCosts": {
+        "budget": {
+          "stay": 4000,
+          "food": 2000,
+          "transport": 3000,
+          "activities": 1500
+        },
+        "mid": {
+          "stay": 9000,
+          "food": 4000,
+          "transport": 7000,
+          "activities": 3000
+        },
+        "luxury": {
+          "stay": 20000,
+          "food": 8000,
+          "transport": 15000,
+          "activities": 6000
+        }
+      },
+      "tips": [
+        "The access road is steep and narrow; use a local driver or 4x4.",
+        "Mobile signal is limited, so download maps and save trip details offline.",
+        "Wear leech socks on forest trails, especially after rain."
+      ],
+      "nearby": [
+        "Lakegala",
+        "Knuckles Mountain Range",
+        "Corbet's Gap",
+        "Nitre Cave"
+      ],
+      "rainyDayAlternatives": [
+        {
+          "title": "Homestay cooking with a village family",
+          "description": "Help prepare a traditional meal in a covered village kitchen.",
+          "type": "food"
+        },
+        {
+          "title": "Village life experience",
+          "description": "Learn about paddy farming and village crafts from your hosts.",
+          "type": "indoor"
+        },
+        {
+          "title": "Wait out the rain",
+          "description": "Avoid the mountain road during heavy rain; landslides and wash-outs are possible.",
+          "type": "tip"
+        }
+      ]
+    },
+    {
+      "id": "riverston",
+      "name": "Riverston",
+      "district": "Matale",
+      "province": "Central",
+      "category": "nature",
+      "isHiddenGem": true,
+      "isFeatured": false,
+      "shortDescription": "Windswept highland viewpoints and waterfalls.",
+      "description": "Riverston is a cool, windy highland area on the edge of the Knuckles Range with grassland viewpoints, mist and waterfalls. It is far quieter than the better-known hill-country towns.",
+      "bestTimeToVisit": "January to April",
+      "idealDays": 1,
+      "latitude": 7.5262,
+      "longitude": 80.7385,
+      "image": "assets/images/destinations/riverston.jpg",
+      "imageCredit": "",
+      "dailyCosts": {
+        "budget": {
+          "stay": 4500,
+          "food": 2500,
+          "transport": 3000,
+          "activities": 1000
+        },
+        "mid": {
+          "stay": 11000,
+          "food": 5000,
+          "transport": 7000,
+          "activities": 2500
+        },
+        "luxury": {
+          "stay": 25000,
+          "food": 9000,
+          "transport": 14000,
+          "activities": 5000
+        }
+      },
+      "tips": [
+        "Carry a light jacket; it is often windy and misty.",
+        "Start early, as clouds frequently cover the viewpoints by afternoon.",
+        "Stay on marked paths near cliff edges."
+      ],
+      "nearby": [
+        "Pitawala Pathana",
+        "Sera Ella",
+        "Bambarakiri Ella",
+        "Aluvihare Rock Temple"
+      ],
+      "rainyDayAlternatives": [
+        {
+          "title": "Matale spice gardens",
+          "description": "Guided tours of spice gardens with covered demonstration areas.",
+          "type": "indoor"
+        },
+        {
+          "title": "Aluvihare Rock Temple",
+          "description": "A historic cave temple near Matale where Buddhist scriptures were first written down.",
+          "type": "cultural"
+        },
+        {
+          "title": "Bambarakiri Ella",
+          "description": "A waterfall with a suspension bridge, visit only when rain is light.",
+          "type": "outdoor"
+        }
+      ]
+    },
+    {
+      "id": "kalpitiya",
+      "name": "Kalpitiya",
+      "district": "Puttalam",
+      "province": "North Western",
+      "category": "beach",
+      "isHiddenGem": true,
+      "isFeatured": false,
+      "shortDescription": "Lagoons, dolphins and kitesurfing on the north-west coast.",
+      "description": "Kalpitiya is a quiet peninsula of lagoons, islands and sandy beaches. It is known for dolphin-watching boat trips, kitesurfing and the Bar Reef marine sanctuary.",
+      "bestTimeToVisit": "November to April for dolphins; May to October for kitesurfing",
+      "idealDays": 2,
+      "latitude": 8.2333,
+      "longitude": 79.7667,
+      "image": "assets/images/destinations/kalpitiya.jpg",
+      "imageCredit": "",
+      "dailyCosts": {
+        "budget": {
+          "stay": 5000,
+          "food": 2500,
+          "transport": 2000,
+          "activities": 4000
+        },
+        "mid": {
+          "stay": 14000,
+          "food": 5500,
+          "transport": 5000,
+          "activities": 9000
+        },
+        "luxury": {
+          "stay": 40000,
+          "food": 13000,
+          "transport": 12000,
+          "activities": 15000
+        }
+      },
+      "tips": [
+        "Dolphin trips leave early in the morning when the sea is calmest.",
+        "Strong winds make it ideal for kitesurfing, but not for small boats in the afternoon.",
+        "Bring strong sun protection; there is little shade on the lagoon."
+      ],
+      "nearby": [
+        "Kalpitiya Dutch Fort",
+        "Alankuda Beach",
+        "Bar Reef Marine Sanctuary",
+        "Wilpattu National Park"
+      ],
+      "rainyDayAlternatives": [
+        {
+          "title": "Kalpitiya Dutch Fort and St Peter's Church",
+          "description": "Short visits to historic colonial buildings in Kalpitiya town.",
+          "type": "cultural"
+        },
+        {
+          "title": "Kitesurf school theory session",
+          "description": "Many kite schools teach theory and equipment lessons indoors.",
+          "type": "indoor"
+        },
+        {
+          "title": "Lagoon-side seafood meal",
+          "description": "Fresh local seafood at covered restaurants by the lagoon.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "id": "ritigala",
+      "name": "Ritigala",
+      "district": "Anuradhapura",
+      "province": "North Central",
+      "category": "cultural",
+      "isHiddenGem": true,
+      "isFeatured": false,
+      "shortDescription": "Forest monastery ruins on an isolated mountain.",
+      "description": "Ritigala is a strict nature reserve where the stone ruins of an ancient forest monastery lie hidden in the jungle. Stone pathways, meditation platforms and ponds create a peaceful, atmospheric visit.",
+      "bestTimeToVisit": "February to September",
+      "idealDays": 1,
+      "latitude": 8.1167,
+      "longitude": 80.65,
+      "image": "assets/images/destinations/ritigala.jpg",
+      "imageCredit": "",
+      "dailyCosts": {
+        "budget": {
+          "stay": 4500,
+          "food": 2500,
+          "transport": 2500,
+          "activities": 1500
+        },
+        "mid": {
+          "stay": 12000,
+          "food": 5000,
+          "transport": 6000,
+          "activities": 3000
+        },
+        "luxury": {
+          "stay": 35000,
+          "food": 12000,
+          "transport": 13000,
+          "activities": 6000
+        }
+      },
+      "tips": [
+        "Stay on the marked path; the surrounding area is a strict nature reserve.",
+        "Local guides are usually available at the entrance.",
+        "Stone steps can be slippery and uneven."
+      ],
+      "nearby": [
+        "Habarana",
+        "Avukana Buddha Statue",
+        "Sigiriya",
+        "Anuradhapura"
+      ],
+      "rainyDayAlternatives": [
+        {
+          "title": "Avukana Buddha Statue",
+          "description": "A 12-metre ancient standing Buddha carved from rock, a short visit.",
+          "type": "cultural"
+        },
+        {
+          "title": "Habarana village tour",
+          "description": "Covered bullock-cart and village visits around Habarana.",
+          "type": "indoor"
+        },
+        {
+          "title": "Rest and return later",
+          "description": "The forest paths are best avoided in heavy rain.",
+          "type": "tip"
+        }
+      ]
+    },
+    {
+      "id": "liptons_seat",
+      "name": "Lipton's Seat",
+      "district": "Badulla",
+      "province": "Uva",
+      "category": "hill_country",
+      "isHiddenGem": true,
+      "isFeatured": false,
+      "shortDescription": "Sweeping tea-country viewpoint above Haputale.",
+      "description": "Lipton's Seat is a viewpoint above the Dambatenne tea estate near Haputale, where Sir Thomas Lipton is said to have surveyed his plantations. On clear mornings the view stretches across several provinces.",
+      "bestTimeToVisit": "January to March, early mornings",
+      "idealDays": 1,
+      "latitude": 6.7853,
+      "longitude": 80.9603,
+      "image": "assets/images/destinations/liptons_seat.jpg",
+      "imageCredit": "",
+      "dailyCosts": {
+        "budget": {
+          "stay": 4500,
+          "food": 2500,
+          "transport": 2000,
+          "activities": 1000
+        },
+        "mid": {
+          "stay": 12000,
+          "food": 5000,
+          "transport": 5000,
+          "activities": 2500
+        },
+        "luxury": {
+          "stay": 35000,
+          "food": 12000,
+          "transport": 12000,
+          "activities": 5000
+        }
+      },
+      "tips": [
+        "Arrive before 8.00 am, as mist usually rises by mid-morning.",
+        "Walk down through the tea estate to the Dambatenne factory.",
+        "Buy fresh tea directly from the estate shop."
+      ],
+      "nearby": [
+        "Dambatenne Tea Factory",
+        "Haputale town",
+        "Adisham Bungalow",
+        "Diyaluma Falls"
+      ],
+      "rainyDayAlternatives": [
+        {
+          "title": "Dambatenne Tea Factory tour",
+          "description": "Indoor guided tour of a historic working tea factory.",
+          "type": "indoor"
+        },
+        {
+          "title": "Adisham Bungalow",
+          "description": "A stone country house run by Benedictine monks; check opening days before visiting.",
+          "type": "cultural"
+        },
+        {
+          "title": "Haputale tea rooms",
+          "description": "Warm tea and snacks in small cafes in Haputale town.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "id": "delft_island",
+      "name": "Delft Island",
+      "district": "Jaffna",
+      "province": "Northern",
+      "category": "nature",
+      "isHiddenGem": true,
+      "isFeatured": false,
+      "shortDescription": "Remote island with wild ponies and coral-stone walls.",
+      "description": "Delft (Neduntheevu) is a flat, windswept island off the Jaffna peninsula, reached by ferry. It is known for its wild ponies, coral-stone walls, a giant baobab tree and Dutch-era ruins.",
+      "bestTimeToVisit": "January to September",
+      "idealDays": 1,
+      "latitude": 9.5167,
+      "longitude": 79.6833,
+      "image": "assets/images/destinations/delft_island.jpg",
+      "imageCredit": "",
+      "dailyCosts": {
+        "budget": {
+          "stay": 4500,
+          "food": 2500,
+          "transport": 3000,
+          "activities": 1000
+        },
+        "mid": {
+          "stay": 12000,
+          "food": 5000,
+          "transport": 6000,
+          "activities": 2500
+        },
+        "luxury": {
+          "stay": 30000,
+          "food": 10000,
+          "transport": 12000,
+          "activities": 5000
+        }
+      },
+      "tips": [
+        "Ferries leave from Kurikadduwan (KKD) jetty and schedules are limited; arrive early.",
+        "Bring water, snacks and cash; facilities on the island are basic.",
+        "Return ferry times can change with the weather, so confirm before exploring."
+      ],
+      "nearby": [
+        "Jaffna Fort",
+        "Nainativu (Nagadeepa)",
+        "Casuarina Beach",
+        "Nallur Kandaswamy Kovil"
+      ],
+      "rainyDayAlternatives": [
+        {
+          "title": "Jaffna Public Library",
+          "description": "A landmark library building in Jaffna town; check visiting hours.",
+          "type": "cultural"
+        },
+        {
+          "title": "Nallur Kandaswamy Kovil",
+          "description": "A major Hindu temple with covered halls; men remove shirts before entering.",
+          "type": "cultural"
+        },
+        {
+          "title": "Jaffna Fort ramparts",
+          "description": "Short walks around the Dutch fort when showers pass.",
+          "type": "cultural"
+        }
+      ]
+    }
+  ]
+}
