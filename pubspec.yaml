@@ -1,0 +1,47 @@
+name: travelmate
+description: "Travelism - Sri Lanka: Your Budget. Your Journey. Your Sri Lanka."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+
+# Versions below are the ones `flutter pub add` selected on the development
+# laptop (Flutter 3.41.6 / Dart 3.11.4).
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^5.1.0       # Connects the app to the Firebase project
+  firebase_auth: ^7.0.1       # Email/password sign-in and ID tokens
+  http: ^1.6.0                # Calls the Cloud Firestore REST API (GET/POST/PATCH/DELETE)
+  provider: ^6.1.5+1          # State management (ChangeNotifier + Provider)
+  sqflite: ^2.4.2+1           # SQLite database for offline storage
+  path: ^1.9.1                # Builds the database file path
+  connectivity_plus: ^7.3.2   # Detects online/offline status
+  uuid: ^4.6.0                # Creates unique IDs for trips/expenses on the phone
+  intl: ^0.20.3               # Number and date formatting
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/
+    - assets/images/destinations/
+
+  # Fonts are bundled inside the app so text looks the same offline.
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
