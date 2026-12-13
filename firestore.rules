@@ -1,0 +1,68 @@
+rules_version = '2';
+
+// Travelism - Cloud Firestore security rules.
+//
+// Paste this file into Firebase console -> Firestore Database -> Rules
+// and click "Publish".
+//
+// Data model (every record belongs to ONE signed-in user):
+//   users/{userId}                          profile & preferences
+//   users/{userId}/trips/{tripId}           saved trips
+//   users/{userId}/expenses/{expenseId}     trip expenses (tripId field)
+//   users/{userId}/favourites/{destId}      favourite destinations
+//
+// Nobody can read or write another user's data. Anything not matched
+// below is denied by default.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isOwner(userId) {
+      return request.auth != null && request.auth.uid == userId;
+    }
+
+    function isText(value, min, max) {
+      return value is string && value.size() >= min && value.size() <= max;
+    }
+
+    match /users/{userId} {
+      allow read, delete: if isOwner(userId);
+      allow create, update: if isOwner(userId)
+        && request.resource.data.userId == userId
+        && isText(request.resource.data.displayName, 0, 50);
+
+      match /trips/{tripId} {
+        allow read, delete: if isOwner(userId);
+        allow create, update: if isOwner(userId)
+          && request.resource.data.userId == userId
+          && request.resource.data.id == tripId
+          && isText(request.resource.data.title, 1, 60)
+          && request.resource.data.budget is number
+          && request.resource.data.budget > 0
+          && request.resource.data.travellers is int
+          && request.resource.data.travellers >= 1
+          && request.resource.data.travellers <= 20
+          && request.resource.data.status in ['planned', 'ongoing', 'completed', 'cancelled'];
+      }
+
+      match /expenses/{expenseId} {
+        allow read, delete: if isOwner(userId);
+        allow create, update: if isOwner(userId)
+          && request.resource.data.userId == userId
+          && request.resource.data.id == expenseId
+          && isText(request.resource.data.tripId, 1, 100)
+          && request.resource.data.amount is number
+          && request.resource.data.amount > 0
+          && request.resource.data.category in ['transport', 'accommodation', 'food', 'activities', 'other']
+          && isText(request.resource.data.description, 1, 80);
+      }
+
+      match /favourites/{destinationId} {
+        allow read, delete: if isOwner(userId);
+        allow create, update: if isOwner(userId)
+          && request.resource.data.userId == userId
+          && request.resource.data.destinationId == destinationId;
+      }
+    }
+  }
+}
