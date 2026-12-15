@@ -1,0 +1,1 @@
+{"firestore":{"rules":"firestore.rules"},"flutter":{"platforms":{"android":{"default":{"projectId":"travelism-a00ea","appId":"1:969137199308:android:348ae550cfc461533f0a69","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"travelism-a00ea","configurations":{"android":"1:969137199308:android:348ae550cfc461533f0a69"}}}}}}
