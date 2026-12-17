@@ -12,9 +12,8 @@ plugins {
     id("dev.flutter.flutter-gradle-plugin")
 }
 
-// Release signing key (owned by the client).
-// The file android/key.properties is created on the client's own PC
-// (see FIREBASE_SETUP.md, "Release signing"). It is never shared or committed.
+// Release signing uses android/key.properties if it exists.
+// That file is never committed.
 // If the file does not exist, release builds fall back to the debug key,
 // so the project still builds and runs without a release keystore.
 val keystoreProperties = Properties()
@@ -55,8 +54,6 @@ android {
 
     buildTypes {
         release {
-            // Use the client's release key when key.properties exists,
-            // otherwise the debug key (fine for testing, not for Play Store).
             signingConfig = if (keystorePropertiesFile.exists()) {
                 signingConfigs.getByName("release")
             } else {

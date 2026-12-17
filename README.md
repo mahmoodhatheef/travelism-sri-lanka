@@ -12,9 +12,6 @@ and Firebase.
 | Platform | Android 6.0 (API 23) and newer |
 | Backend | Firebase Authentication + Cloud Firestore (REST API) |
 
-> **New here?** Read **[CLIENT_HANDOVER.md](CLIENT_HANDOVER.md)** first, then
-> follow **[FIREBASE_SETUP.md](FIREBASE_SETUP.md)** to connect your own
-> Firebase project. The app does not run until that is done.
 
 ---
 
@@ -119,11 +116,8 @@ lib/
 assets/                        destination guide, culture guide, fonts, photos
 test/                          unit and widget tests
 tools/                         photo download script
-docs/                          checklist, test cases, Android setup
 firestore.rules                Firestore security rules
 firebase.json                  Firebase CLI config (rules deploy)
-FIREBASE_SETUP.md              Firebase + build guide for your own project
-CLIENT_HANDOVER.md             ownership, configuration and handover notes
 ```
 
 **Custom components:** `TravelNavBar`, `BudgetRing` (CustomPainter),
@@ -133,7 +127,6 @@ CLIENT_HANDOVER.md             ownership, configuration and handover notes
 
 ## 7. Firebase configuration
 The app connects to **your own** Firebase project. Full steps:
-**[FIREBASE_SETUP.md](FIREBASE_SETUP.md)**. In short:
 
 1. Create a Firebase project; enable **Authentication → Email/Password**.
 2. Create the **Firestore `(default)` database** (production mode).
@@ -171,8 +164,7 @@ GET (read/list), POST `?documentId=` (create), PATCH (update), DELETE.
 ## 9. Getting started (Windows)
 Requirements: Flutter 3.41.x, Android Studio (Android SDK), Node.js LTS,
 Firebase CLI and FlutterFire CLI – install commands in
-[FIREBASE_SETUP.md](FIREBASE_SETUP.md) steps 1–4.
-
+Complete the Firebase setup steps above first.
 ```powershell
 cd <project folder>
 flutter pub get
@@ -187,7 +179,7 @@ flutter run -d <device-id>
 flutter build apk --release    # build\app\outputs\flutter-apk\app-release.apk
 ```
 Release builds are signed with your own key when `android\key.properties`
-exists (see FIREBASE_SETUP.md steps 16–17); otherwise with the debug key.
+exists otherwise with the debug key.
 
 ## 11. Testing
 ```powershell
@@ -198,7 +190,6 @@ flutter test
 recommendations and suggestions, navigation and Android back button,
 expenses, model JSON, Firestore encoding, sync-queue merging, conflict rule,
 data files, splash layout and custom widgets. They run without Firebase.
-Manual device tests: `docs/TEST_CASES.md`.
 
 ## 12. Known limitations
 - The app needs your Firebase configuration before it can run
